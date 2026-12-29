@@ -16,9 +16,9 @@ Compare the original gold, silver, and a silver rim with gold accents from left 
 
 [![Gold, silver and silver with gold accents on both sides](preview/metal-study.png)](preview/metal-study.png)
 
-The reverse pairing keeps the rim and hole rings gold, with silver lines and details.
+Both sides pair a gold rim and gold hole rings with silver traces. On **Bloom**, the halo and three stars echo the gold of Cinderella’s crown on **Ash**.
 
-[![Gold rim with silver details on Ash and Bloom](preview/gold-rim-silver-details.png)](preview/gold-rim-silver-details.png)
+[![Gold rims and silver traces, with a gold halo and three gold stars on Bloom](preview/gold-rim-silver-details.png)](preview/gold-rim-silver-details.png)
 
 The project files use gold (ENIG). The silver and two-tone finishes are visual studies only.
 
